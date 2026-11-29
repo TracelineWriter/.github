@@ -1,10 +1,3 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/traceline-cream.png">
-    <img src="assets/traceline-navy.png" width="160" alt="Traceline logo">
-  </picture>
-</p>
+# Traceline
 
-# TracelineWriter
-
-TracelineWriter is the GitHub organization behind Traceline, a writing app.
+Traceline Writer is the GitHub organization behind Traceline, a writing app.
